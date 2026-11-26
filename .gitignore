@@ -1,0 +1,15 @@
+/target
+**/*.rs.bk
+*.pdb
+
+# local data directories created by the server / benchmarks
+/data
+/lsmkv-data
+/bench-data
+
+# editors / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
