@@ -33,3 +33,17 @@ tokio = { version = "=1.46.1", features = ["rt-multi-thread", "net", "io-util", 
 [dev-dependencies]
 criterion = { version = "=0.5.1", default-features = false, features = ["cargo_bench_support"] }
 tempfile = "=3.14.0"
+
+[[bench]]
+name = "micro"
+harness = false
+
+[[bench]]
+name = "throughput"
+harness = false
+
+[profile.release]
+debug = 1
+
+[profile.bench]
+debug = 1
